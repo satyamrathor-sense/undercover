@@ -7,6 +7,7 @@ The claims pilot in `docs/PLAN.md` is built: all six phases are done.
 - `npm run dev` starts the backend on port 8000 and the dashboard on http://localhost:5173.
 - `uv run -m backend.seed` rebuilds the database from `data/`, putting every claim back in the queue.
 - `uv run -m agent` works every waiting claim in queue order and prints each decision, then a count. `uv run -m agent CLM-1001` works one claim. Both use the real model through OpenRouter.
+- The agent uses `openai/gpt-6-luna` unless `MODEL_NAME` is set. To run it for free, add `MODEL_NAME=openrouter/free` to `.env`. Free models have rate limits and may decide differently.
 
 ## Built
 
